@@ -3,7 +3,7 @@
 ### 📝 Description du projet
 Ce projet est une solution matérielle autonome pour contrôler les caméras Sony (testé sur RX100M2 uniquement) via WiFi, contournant les limitations de l'application mobile propriétaire.
 
-Le développement s'est appuyé sur l'analyse de l'API officielle Sony ainsi que sur du reverse engineering.
+Le développement s'est appuyé sur l'analyse de l'API officielle Sony ainsi que sur du reverse engineering. L'enjeu de ce projet a été de décrypter une documentation technique industrielle pour la rendre exploitable sur un simple microcontrôleur ESP32, tout en rendant l'interface facile à utiliser pour le photographe.
 
 ### 📚 Documentation Technique
 Les documents officiels de l'API Sony utilisés pour ce projet sont inclus dans ce dépôt pour référence :
