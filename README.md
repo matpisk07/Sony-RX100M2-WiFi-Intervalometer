@@ -16,6 +16,21 @@ Les documents officiels de l'API Sony utilisés pour ce projet sont inclus dans 
 * **Protocole :** Envoi de requêtes HTTP POST avec des payloads JSON (ex: `setShootMode`, `actTakePicture`) directement vers l'API de la caméra.
 * **Fonctionnalité :** Calcul automatique de la durée totale et feedback en temps réel sur l'écran LCD.
 
+### 🔌 Câblage (Pinout)
+
+* **Écran LCD 16x2** :
+    * **RS** -> Pin **D7**
+    * **E (Enable)** -> Pin **D6**
+    * **D4** -> Pin **D5**
+    * **D5** -> Pin **D4**
+    * **D6** -> Pin **D3**
+    * **D7** -> Pin **D2**
+    * *Note : Le contraste est géré par un potentiomètre 10kΩ relié à la broche V0 du LCD.*
+* **Interface tactile** :
+    * **Bouton de déclenchement** -> Pin **A0** (Simple fil utilisé avec la fonction `touchRead`).
+* **Alimentation** : 
+    * L'ensemble est alimenté via le port USB du Nano ESP32 (**VBUS** pour le 5V du LCD).
+
 ### 📺 Démo Vidéo
 [▶️ Voir la démonstration vidéo sur YouTube](https://youtu.be/QnyCpHmKMt4)
 
